@@ -1,1 +1,2 @@
 1. [Anuvaad Testing Stratergies](https://github.com/project-anuvaad/anuvaad-automation/wiki/Anuvaad-Testing-Stratergies)
+2. [Anuvaad Automation Stratergies](https://github.com/project-anuvaad/anuvaad-automation/wiki/Anuvaad-Automation-Stratergies)
